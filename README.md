@@ -6,13 +6,13 @@ on **BYD head units** (DiLink, Android 10). The original needs Android 12.
 ## Install
 
 1. Get **Files 17**, build **370401260** (`com.google.android.documentsui`, nodpi, Android 12+). Only this build works.
-2. In Morphe Manager, add the patches file (`patches-1.0.0.mpp`) or this repository as a patch source.
+2. In Morphe Manager, add the patches file (`patches-0.0.1-dev-1.mpp`) or this repository as a patch source.
 3. Patch with **Android 10 support** and install.
 4. Open **Files** and allow storage access.
 
 The car's own file picker stays as it is: this is a second app.
 
-**Status:** 1.0.0 has not been tested on a head unit yet.
+**Status:** 0.0.1-dev-1 has not been tested on a head unit yet.
 
 ## What the patch does
 
