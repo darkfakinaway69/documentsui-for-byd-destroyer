@@ -62,9 +62,7 @@ jobs:
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" "$mpp" --clobber
           else
-            # A version with a suffix (0.0.1-dev-1) is a pre-release on GitHub. Morphe Manager offers it either way.
-            case "$version" in *-*) channel="--prerelease" ;; *) channel="--latest" ;; esac
-            gh release create "$tag" "$mpp" --title "$tag" --notes "$notes" --target "$branch" $channel
+            gh release create "$tag" "$mpp" --title "$tag" --notes "$notes" --target "$branch" --latest
           fi
 
           # The file Morphe Manager reads to find the newest bundle.
