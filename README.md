@@ -29,9 +29,7 @@ on **BYD head units** (DiLink, Android 10). The original needs Android 12.
 3. Patch with **Android 10 support** and install.
 4. Open **Files** and allow storage access.
 
-The car's own file picker stays as it is: this is a second app.
-
-**Status:** 1.0.0 has not been tested on a head unit yet.
+The car's own file picker stays as it is: this is a second app. Tested and working on a BYD Destroyer 05 (DiLink 3.0, Android 10).
 
 ## What the patch does
 
@@ -45,10 +43,7 @@ The car's own file picker stays as it is: this is a second app.
 
 ## Limits
 
-- **SD cards and USB drives are read-only** unless the head unit lets apps write to them: Android 10 doesn't by default.
-  Copying from them and installing APKs works by reading.
 - No eject button, and no files from other apps' storage (such as Drive): only system apps can do these.
-- It doesn't replace the system's file picker in other apps.
 - On a phone that already has this app as a system app, Android refuses the patched one (different signature).
 
 ## Build
